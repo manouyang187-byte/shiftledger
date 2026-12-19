@@ -1,0 +1,34 @@
+# Personal records and SQLite sidecar files
+/data/
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.csv
+*.xlsx
+*.log
+.env
+.env.*
+docs/PORTFOLIO.md
+
+# Python environments and tools
+.venv/
+venv/
+appenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local builds
+/build/
+/dist/
+*.spec
+*.exe
+*.zip
